@@ -1,0 +1,15 @@
+{
+  "model": "CNN v2 \u2014 validated candidate on original 30K group-safe split",
+  "selection_status": "FPR_GUARDRAIL_MET",
+  "chosen_candidate": "balanced_cap3",
+  "train_rows": 141878,
+  "validation_rows": 403328,
+  "test_rows_reserved_not_evaluated": 504160,
+  "validation_macro_f1": 0.6848141343836064,
+  "validation_attack_recall": 0.9969465648854962,
+  "validation_benign_false_positive_rate": 0.028349562062957925,
+  "validation_false_alarms": 9503,
+  "prior_cnn_v1_validation_macro_f1": 0.4347841208681451,
+  "prior_cnn_v1_validation_benign_fpr": 0.11071931457483115,
+  "test_evaluated": false
+}

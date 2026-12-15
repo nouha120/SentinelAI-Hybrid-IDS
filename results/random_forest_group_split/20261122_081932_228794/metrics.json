@@ -1,0 +1,18 @@
+{
+  "model": "Random Forest \u2014 exact-feature group split",
+  "accuracy": 0.9973976515391939,
+  "macro_precision": 0.7994091534750479,
+  "macro_recall": 0.8575128154153698,
+  "macro_f1": 0.8228137573078297,
+  "weighted_f1": 0.9975179909479921,
+  "binary_attack_precision": 0.9877990736118689,
+  "binary_attack_recall": 0.9993070969711917,
+  "benign_false_positive_rate": 0.0025082873719305698,
+  "train_macro_f1": 0.9999822217775505,
+  "validation_macro_f1": 0.7969745149846191,
+  "train_rows": 141878,
+  "validation_rows": 403328,
+  "test_rows": 504160,
+  "test_prediction_seconds": 7.74375650001457,
+  "binary_average_precision": 0.9967986417911432
+}

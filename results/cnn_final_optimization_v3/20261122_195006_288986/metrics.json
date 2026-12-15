@@ -1,0 +1,21 @@
+{
+  "model": "SentinelAI CNN final optimization v3 \u2014 validation only",
+  "selection_status": "FPR_GUARDRAIL_MET",
+  "chosen_candidate": "balanced_cap1_5",
+  "chosen_source": "cnn_v3_new",
+  "train_rows": 141878,
+  "validation_rows": 403328,
+  "test_rows_reserved_not_evaluated": 504160,
+  "validation_macro_f1": 0.6976469467990108,
+  "validation_accuracy": 0.9812633886067915,
+  "validation_attack_recall": 0.9975778038755138,
+  "validation_benign_fpr": 0.021461301639579006,
+  "validation_false_alarms": 7194,
+  "binary_TN": 328014,
+  "binary_FP": 7194,
+  "binary_FN": 165,
+  "binary_TP": 67955,
+  "prior_cnn_v2_validation_macro_f1": 0.6848141343836064,
+  "prior_cnn_v2_validation_benign_fpr": 0.028349562062957925,
+  "test_evaluated": false
+}

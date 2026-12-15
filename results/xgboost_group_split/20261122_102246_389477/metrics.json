@@ -1,0 +1,17 @@
+{
+  "model": "XGBoost \u2014 shared 30K exact-feature group split",
+  "accuracy": 0.9982049349412885,
+  "macro_f1": 0.8901049672612422,
+  "weighted_f1": 0.9982711631401442,
+  "macro_precision": 0.8676813576798023,
+  "macro_recall": 0.922423203230339,
+  "train_macro_f1": 0.9744964874969394,
+  "validation_macro_f1": 0.884094758453929,
+  "binary_attack_precision": 0.9917065613679514,
+  "binary_attack_recall": 0.9998825588086766,
+  "benign_false_positive_rate": 0.001699239399442974,
+  "train_rows": 141878,
+  "validation_rows": 403328,
+  "test_rows": 504160,
+  "test_prediction_seconds": 11.902146499982337
+}

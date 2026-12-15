@@ -1,0 +1,4 @@
+true_class,support,correct,recall,most_common_misclassifications
+Web Attack - Brute Force,235,227,0.9659574468085106,SSH-Patator: 7; DoS GoldenEye: 1
+Web Attack - XSS,105,2,0.01904761904761905,Web Attack - Brute Force: 99; DoS Hulk: 2; SSH-Patator: 2
+Web Attack - Sql Injection,3,0,0.0,Web Attack - Brute Force: 2; DoS GoldenEye: 1

@@ -1,0 +1,16 @@
+class,full,train,validation,test
+BENIGN,2095057,10000,335208,419011
+Bot,1948,1247,311,390
+DDoS,128014,10000,20482,25603
+DoS GoldenEye,10286,6582,1646,2058
+DoS Hulk,172846,10000,27656,34570
+DoS Slowhttptest,5228,3346,837,1045
+DoS slowloris,5385,3446,862,1077
+FTP-Patator,5931,3795,949,1187
+Heartbleed,11,7,2,2
+Infiltration,36,23,6,7
+PortScan,90694,10000,14511,18138
+SSH-Patator,3219,2060,515,644
+Web Attack - Brute Force,1470,941,235,294
+Web Attack - Sql Injection,21,14,3,4
+Web Attack - XSS,652,417,105,130

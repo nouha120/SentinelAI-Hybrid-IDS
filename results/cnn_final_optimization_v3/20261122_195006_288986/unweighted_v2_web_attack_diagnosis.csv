@@ -1,0 +1,4 @@
+true_class,support,correct,recall,most_common_misclassifications
+Web Attack - Brute Force,235,217,0.9234042553191489,BENIGN: 10; SSH-Patator: 7; DoS Hulk: 1
+Web Attack - XSS,105,1,0.009523809523809525,Web Attack - Brute Force: 100; BENIGN: 3; SSH-Patator: 1
+Web Attack - Sql Injection,3,0,0.0,BENIGN: 2; DoS GoldenEye: 1

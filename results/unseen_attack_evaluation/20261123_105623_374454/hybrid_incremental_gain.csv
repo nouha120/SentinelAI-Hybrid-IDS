@@ -1,0 +1,4 @@
+heldout_attack,hybrid_minus_xgb_recall_pp,hybrid_minus_xgb_fpr_pp
+DoS Hulk,14.586346543245583,0.9990811675139019
+PortScan,0.0,0.9984845230424095
+Web Attack - XSS,0.0,0.9996778119853942

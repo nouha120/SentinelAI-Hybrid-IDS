@@ -1,0 +1,19 @@
+{
+  "model": "SentinelAI LSTM v2 optimized vs frozen LSTM v1 \u2014 validation only",
+  "selection_status": "FPR_GUARDRAIL_MET",
+  "chosen_candidate": "lstm_v1_unweighted_reference",
+  "train_rows": 141878,
+  "validation_rows": 403328,
+  "test_rows_reserved_not_evaluated": 504160,
+  "validation_macro_f1": 0.5876749826565242,
+  "validation_accuracy": 0.9784889717549984,
+  "validation_attack_recall": 0.9940986494421609,
+  "validation_benign_fpr": 0.023967208419846783,
+  "validation_false_alarms": 8034,
+  "binary_TN": 327174,
+  "binary_FP": 8034,
+  "binary_FN": 402,
+  "binary_TP": 67718,
+  "test_evaluated": false,
+  "baseline_reused": true
+}

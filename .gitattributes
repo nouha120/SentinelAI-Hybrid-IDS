@@ -1,0 +1,5 @@
+clean_data.csv filter=lfs diff=lfs merge=lfs -text
+data/raw/**/*.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/**/*.csv filter=lfs diff=lfs merge=lfs -text
+data/extrenal/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+results/**/*.joblib filter=lfs diff=lfs merge=lfs -text

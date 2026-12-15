@@ -1,0 +1,22 @@
+{
+  "model": "CNN 1D \u2014 shared 30K group-safe split",
+  "train_macro_f1": 0.7629194636585975,
+  "validation_macro_f1": 0.4347841208681451,
+  "validation_binary_attack_recall": 0.9970052847915444,
+  "validation_benign_false_positive_rate": 0.11071931457483115,
+  "training_seconds": 137.67640769999707,
+  "train_rows": 141878,
+  "validation_rows": 403328,
+  "test_rows": 504160,
+  "test_metrics": {
+    "accuracy": 0.903451285306252,
+    "macro_precision": 0.36585368155156683,
+    "macro_recall": 0.8377776887303585,
+    "macro_f1": 0.43548143764902514,
+    "weighted_f1": 0.929211645078746,
+    "binary_attack_precision": 0.6489579670035627,
+    "binary_attack_recall": 0.996899552549061,
+    "benign_false_positive_rate": 0.10958423525874023,
+    "test_prediction_seconds": 13.757273800001713
+  }
+}

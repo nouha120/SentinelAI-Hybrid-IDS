@@ -1,0 +1,18 @@
+{
+  "candidate": "single_lstm32_unweighted",
+  "weight_cap": null,
+  "units": 32,
+  "source": "lstm_v2_new",
+  "validation_macro_f1": 0.5251209266815356,
+  "validation_accuracy": 0.9668582394477944,
+  "validation_attack_recall": 0.9903552554315913,
+  "validation_benign_fpr": 0.03678014844514451,
+  "validation_false_alarms": 12329,
+  "binary_TN": 322879,
+  "binary_FP": 12329,
+  "binary_FN": 657,
+  "binary_TP": 67463,
+  "best_epoch_by_loss": 22,
+  "epochs_trained": 22,
+  "training_seconds": 1855.2284211000078
+}

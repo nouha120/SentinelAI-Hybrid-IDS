@@ -1,0 +1,16 @@
+Label,Visualization sample rows
+BENIGN,400
+DDoS,400
+PortScan,400
+Bot,400
+Web Attack - Brute Force,400
+Web Attack - XSS,400
+FTP-Patator,400
+SSH-Patator,400
+DoS slowloris,400
+DoS Slowhttptest,400
+DoS Hulk,400
+DoS GoldenEye,400
+Infiltration,36
+Web Attack - Sql Injection,21
+Heartbleed,11

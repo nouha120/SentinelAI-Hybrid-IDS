@@ -1,0 +1,26 @@
+[
+  {
+    "Partition A": "train",
+    "Partition B": "validation",
+    "Rows A": 61880,
+    "Rows B": 403328,
+    "Matching Rows A": 48,
+    "Overlap Rate (%)": 0.077569
+  },
+  {
+    "Partition A": "train",
+    "Partition B": "test",
+    "Rows A": 61880,
+    "Rows B": 504160,
+    "Matching Rows A": 65,
+    "Overlap Rate (%)": 0.105042
+  },
+  {
+    "Partition A": "validation",
+    "Partition B": "test",
+    "Rows A": 403328,
+    "Rows B": 504160,
+    "Matching Rows A": 1515,
+    "Overlap Rate (%)": 0.375625
+  }
+]

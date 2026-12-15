@@ -1,0 +1,11 @@
+{
+  "candidate": "unweighted",
+  "weight_cap": null,
+  "validation_macro_f1": 0.6513968907412507,
+  "validation_attack_recall": 0.9889900176159718,
+  "validation_benign_fpr": 0.004471850313834992,
+  "validation_false_alarms": 1499,
+  "best_epoch_by_loss": 8,
+  "epochs_trained": 13,
+  "training_seconds": 205.26891969999997
+}

@@ -1,0 +1,6 @@
+{
+  "type": "GATED_OR",
+  "if_fpr_budget": 0.01,
+  "if_score_threshold": 0.6203634619303849,
+  "benign_probability_gate": 0.99
+}

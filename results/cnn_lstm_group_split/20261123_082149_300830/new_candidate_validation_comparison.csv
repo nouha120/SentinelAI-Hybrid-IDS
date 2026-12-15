@@ -1,0 +1,2 @@
+candidate,weight_cap,architecture,source,validation_macro_f1,validation_accuracy,validation_attack_recall,validation_benign_fpr,validation_false_alarms,binary_TN,binary_FP,binary_FN,binary_TP,best_epoch_by_loss,epochs_trained,training_seconds
+cnn_lstm_unweighted,,conv32_conv48_lstm24,cnn_lstm_new,0.6304961371157216,0.9923015510948905,0.996462125660599,0.007771294241187561,2605,332603,2605,241,67879,11,16,1151.060840799997

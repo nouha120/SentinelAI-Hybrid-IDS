@@ -1,0 +1,45 @@
+{
+  "project": "SentinelAI",
+  "dataset": "CIC-IDS2017",
+  "run_id": "20261027_201436_534159",
+  "mode": "validate",
+  "source_files": [
+    "c:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\data\\processed\\CIC-IDS2017_clean.csv"
+  ],
+  "output_file": null,
+  "chunk_size": 20000,
+  "feature_count": 78,
+  "target_column": "Label",
+  "counts": {
+    "input_rows": 2520798,
+    "missing_labels": 0,
+    "rows_with_missing_or_nonnumeric_features": 0,
+    "rows_with_infinite_features": 0,
+    "invalid_rows_removed": 0,
+    "exact_duplicate_rows_removed": 0,
+    "output_rows": 2520798
+  },
+  "class_counts": {
+    "BENIGN": 2095057,
+    "DDoS": 128014,
+    "PortScan": 90694,
+    "Bot": 1948,
+    "Infiltration": 36,
+    "Web Attack - Brute Force": 1470,
+    "Web Attack - XSS": 652,
+    "Web Attack - Sql Injection": 21,
+    "FTP-Patator": 5931,
+    "SSH-Patator": 3219,
+    "DoS slowloris": 5385,
+    "DoS Slowhttptest": 5228,
+    "DoS Hulk": 172846,
+    "DoS GoldenEye": 10286,
+    "Heartbleed": 11
+  },
+  "methodology": "Trim headers and labels, numeric coercion, drop invalid or infinite rows, remove exact duplicates using 64-bit row hashes.",
+  "limitations": [
+    "Hash collisions are theoretically possible.",
+    "Historical provenance of a pre-existing cleaned CSV cannot be inferred by validation.",
+    "No time-based split, fitted scaling, or model evaluation is performed here."
+  ]
+}

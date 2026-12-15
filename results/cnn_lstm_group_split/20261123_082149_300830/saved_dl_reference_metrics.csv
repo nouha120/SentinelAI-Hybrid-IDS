@@ -1,0 +1,3 @@
+model,validation_macro_f1,validation_benign_fpr,validation_attack_recall
+CNN v3 (saved),0.6976469467990108,0.021461301639579006,0.9975778038755138
+LSTM v1 unweighted (saved),0.5876749826565242,0.023967208419846783,0.9940986494421609

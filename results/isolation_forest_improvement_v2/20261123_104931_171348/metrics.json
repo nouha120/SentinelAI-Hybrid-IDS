@@ -1,0 +1,22 @@
+{
+  "model": "Isolation Forest v2 comparison (BENIGN-only training)",
+  "chosen_candidate": "v2_behavior_clip_1024",
+  "chosen_source": "v2_new",
+  "training_samples_benign": 30000,
+  "validation_rows": 403328,
+  "test_rows_reserved_not_evaluated": 504160,
+  "target_validation_benign_fpr": 0.01,
+  "selected_score_threshold": 0.6203634619303849,
+  "validation_known_attack_recall": 0.1780093951849677,
+  "validation_benign_fpr": 0.009999761342211403,
+  "validation_false_alarms": 3352,
+  "validation_binary_precision": 0.7834345522677348,
+  "validation_binary_f1": 0.290102634034307,
+  "validation_TN": 331856,
+  "validation_FP": 3352,
+  "validation_FN": 55994,
+  "validation_TP": 12126,
+  "validation_known_attack_roc_auc": 0.8723618638156576,
+  "validation_known_attack_average_precision": 0.6233534764515543,
+  "test_evaluated": false
+}

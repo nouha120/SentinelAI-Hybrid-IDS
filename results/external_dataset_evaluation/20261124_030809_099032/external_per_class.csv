@@ -1,0 +1,4 @@
+true_class,support,correct_exact_label,exact_class_recall,binary_attack_recall
+BENIGN,743498,741666,0.9975359718519754,
+DoS GoldenEye,41406,6436,0.15543641018209922,0.18287204752934358
+DoS slowloris,9908,9711,0.9801170771094065,0.9807226483649576

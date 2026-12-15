@@ -1,0 +1,17 @@
+{
+  "candidate": "balanced_cap1_5",
+  "weight_cap": 1.5,
+  "source": "lstm_new",
+  "validation_macro_f1": 0.5170042561517203,
+  "validation_accuracy": 0.9532737622976832,
+  "validation_attack_recall": 0.9962859659424544,
+  "validation_benign_fpr": 0.05470931481348894,
+  "validation_false_alarms": 18339,
+  "binary_TN": 316869,
+  "binary_FP": 18339,
+  "binary_FN": 253,
+  "binary_TP": 67867,
+  "best_epoch_by_loss": 30,
+  "epochs_trained": 30,
+  "training_seconds": 32002.163594500016
+}

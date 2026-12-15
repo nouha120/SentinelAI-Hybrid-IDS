@@ -1,0 +1,79 @@
+feature,importance_mean,importance_std
+Destination Port,0.15667049862142451,0.00040401981361321004
+Fwd IAT Total,0.030330387700546857,0.0
+Flow Packets/s,0.030303030303030276,0.0
+Fwd Packets/s,0.030303030303030276,0.0
+Flow Duration,0.030303030303030276,0.0
+Bwd Packets/s,0.02966561728787731,0.0
+Init_Win_bytes_backward,0.0229138838347428,0.004545454545454519
+Flow IAT Min,0.015178880766934189,0.015178880766934189
+Bwd Packet Length Std,0.0,0.0
+Bwd Packet Length Mean,0.0,0.0
+Total Fwd Packets,0.0,0.0
+Fwd Packet Length Std,0.0,0.0
+Fwd Packet Length Min,0.0,0.0
+Fwd Packet Length Max,0.0,0.0
+Idle Max,0.0,0.0
+Idle Min,0.0,0.0
+Active Std,0.0,0.0
+Idle Mean,0.0,0.0
+Active Min,0.0,0.0
+Bwd Packet Length Max,0.0,0.0
+Bwd IAT Mean,0.0,0.0
+Bwd IAT Std,0.0,0.0
+Bwd IAT Max,0.0,0.0
+Max Packet Length,0.0,0.0
+Fwd URG Flags,0.0,0.0
+Bwd URG Flags,0.0,0.0
+Bwd PSH Flags,0.0,0.0
+Fwd PSH Flags,0.0,0.0
+Bwd IAT Total,0.0,0.0
+Flow IAT Mean,0.0,0.0
+SYN Flag Count,0.0,0.0
+FIN Flag Count,0.0,0.0
+Packet Length Std,0.0,0.0
+Packet Length Variance,0.0,0.0
+RST Flag Count,0.0,0.0
+Min Packet Length,0.0,0.0
+Bwd Avg Bytes/Bulk,0.0,0.0
+Bwd Avg Packets/Bulk,0.0,0.0
+CWE Flag Count,0.0,0.0
+Fwd Avg Bytes/Bulk,0.0,0.0
+Down/Up Ratio,0.0,0.0
+ECE Flag Count,0.0,0.0
+ACK Flag Count,0.0,0.0
+URG Flag Count,0.0,0.0
+PSH Flag Count,0.0,0.0
+Fwd IAT Max,0.0,0.0
+Bwd Avg Bulk Rate,0.0,0.0
+Idle Std,0.0,0.0
+Fwd Avg Packets/Bulk,0.0,0.0
+Fwd Avg Bulk Rate,0.0,0.0
+act_data_pkt_fwd,0.0,0.0
+Active Max,0.0,0.0
+Active Mean,0.0,0.0
+Avg Bwd Segment Size,0.0,0.0
+Init_Win_bytes_forward,-0.00020921112984251256,0.00029133264462311015
+Subflow Fwd Packets,-0.0003187065075765383,0.0003187065075765383
+Subflow Bwd Packets,-0.0003187065075765383,0.0003187065075765383
+Bwd IAT Min,-0.0003187065075765383,0.0003187065075765383
+Total Backward Packets,-0.0003187065075765383,0.0003187065075765383
+Flow Bytes/s,-0.0003323769958313294,0.0003050360193217472
+Flow IAT Max,-0.0003460392809728208,0.00031869830446323855
+Fwd Packet Length Mean,-0.0006374130151530766,0.0
+Subflow Fwd Bytes,-0.0006374130151530766,0.0
+Avg Fwd Segment Size,-0.0006374130151530766,0.0
+Total Length of Fwd Packets,-0.0006374130151530766,0.0
+Average Packet Size,-0.0006374130151530766,0.0
+Packet Length Mean,-0.0006374130151530766,0.0
+Total Length of Bwd Packets,-0.0006647375854360593,0.0
+Subflow Bwd Bytes,-0.0006647375854360593,0.0
+Fwd IAT Min,-0.010082392090672854,0.0
+min_seg_size_forward,-0.02204488677041283,0.039616632913587635
+Bwd Header Length,-0.04152871626797833,0.04086397868254227
+Fwd IAT Mean,-0.04829811127650652,0.0
+Fwd IAT Std,-0.08166151968400037,0.0
+Fwd Header Length.1,-0.08201208781890995,0.00035056813490957905
+Fwd Header Length,-0.08201208781890995,0.00035056813490957905
+Bwd Packet Length Min,-0.08202710731726048,0.00036558763326011157
+Flow IAT Std,-0.08202710731726048,0.00036558763326011157

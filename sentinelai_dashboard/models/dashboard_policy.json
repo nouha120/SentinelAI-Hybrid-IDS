@@ -1,0 +1,6 @@
+{
+  "type": "XGBoost_only",
+  "if_fpr_budget": null,
+  "if_score_threshold": null,
+  "benign_probability_gate": null
+}

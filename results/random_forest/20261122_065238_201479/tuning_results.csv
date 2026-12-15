@@ -1,0 +1,6 @@
+candidate,macro_f1,training_seconds,params
+0,0.6148257455537114,4.63,{}
+1,0.6139797610219543,4.5,"{'n_estimators': 200, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 20}"
+2,0.607755447132642,20.91,"{'n_estimators': 200, 'min_samples_leaf': 2, 'max_features': 0.7, 'max_depth': None}"
+3,0.6038392538548799,10.79,"{'n_estimators': 100, 'min_samples_leaf': 2, 'max_features': 0.7, 'max_depth': None}"
+4,0.5844694342936928,10.01,"{'n_estimators': 100, 'min_samples_leaf': 2, 'max_features': 0.7, 'max_depth': 12}"

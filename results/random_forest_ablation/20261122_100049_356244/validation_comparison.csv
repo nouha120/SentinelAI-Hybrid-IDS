@@ -1,0 +1,3 @@
+experiment,validation_macro_f1,training_rows,delta_vs_baseline
+78 features — saved 30K baseline,0.7969745149846191,141878,0.0
+77 features — without Destination Port,0.7788929639710672,141878,-0.01808155101355191

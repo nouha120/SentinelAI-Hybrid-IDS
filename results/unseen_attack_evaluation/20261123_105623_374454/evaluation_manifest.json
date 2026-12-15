@@ -1,0 +1,41 @@
+{
+  "project": "SentinelAI",
+  "experiment": "10_unseen_attack_evaluation",
+  "evaluation_kind": "exploratory_leave_one_attack_category_out_validation",
+  "dataset_sha256": "a13ee137ae4eefcf2fdbc7376be63cddd7f0a97f901886dcf8bf22e410a141d9",
+  "split_source": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\random_forest_group_split\\20261122_081932_228794\\split_indices.npz",
+  "isolation_forest_source": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\isolation_forest_improvement_v2\\20261123_104931_171348",
+  "original_test_evaluated": false,
+  "train_rows_capped_original": 141878,
+  "validation_rows": 403328,
+  "test_rows_reserved_not_evaluated": 504160,
+  "heldout_attacks": [
+    "PortScan",
+    "DoS Hulk",
+    "Web Attack - XSS"
+  ],
+  "imputation_fitted_each_time_on_nonheldout_train": true,
+  "supervised_early_stopping_excludes_heldout": true,
+  "anomaly_threshold_frozen": 0.6203634619303849,
+  "anomaly_threshold_calibration_fpr": 0.01,
+  "xgboost_params": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.08,
+    "min_child_weight": 2,
+    "reg_lambda": 2.0,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "early_stopping_rounds": 20
+  },
+  "methodological_limitations": [
+    "The development validation set has been inspected and reused many times.",
+    "IF v2 feature subset and hyperparameters were selected on known attack validation labels, including heldouts.",
+    "Not a fully independent prospective unknown-attack or zero-day evaluation.",
+    "Exact-feature group split does not guarantee session/host/time independence.",
+    "The original test set was examined during earlier ML/CNN-v1 development.",
+    "Only binary identification of held-out types is evaluated; XGBoost cannot name a class it was not trained on."
+  ],
+  "python_version": "3.14.8",
+  "xgboost_version": "3.4.1"
+}

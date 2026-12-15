@@ -1,0 +1,17 @@
+{
+  "candidate": "balanced_cap2",
+  "weight_cap": 2.0,
+  "source": "cnn_v3_new",
+  "validation_macro_f1": 0.6493707214411907,
+  "validation_accuracy": 0.9743583386226595,
+  "validation_attack_recall": 0.9976952436876101,
+  "validation_benign_fpr": 0.029751676570964895,
+  "validation_false_alarms": 9973,
+  "binary_TN": 325235,
+  "binary_FP": 9973,
+  "binary_FN": 157,
+  "binary_TP": 67963,
+  "best_epoch_by_loss": 19,
+  "epochs_trained": 24,
+  "training_seconds": 265.3649834000098
+}

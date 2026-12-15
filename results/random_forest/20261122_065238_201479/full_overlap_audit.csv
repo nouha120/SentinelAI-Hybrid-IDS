@@ -1,0 +1,4 @@
+Partition A,Partition B,Rows A,Rows B,Matching Rows A,Overlap Rate (%)
+train,validation,61880,403328,48,0.077569
+train,test,61880,504160,65,0.105042
+validation,test,403328,504160,1515,0.375625

@@ -1,0 +1,66 @@
+{
+  "xgboost_validation_macro_f1": 0.884094758453929,
+  "validation_comparison": [
+    {
+      "policy": "XGBoost_only",
+      "TP": 68106,
+      "FN": 14,
+      "FP": 542,
+      "TN": 334666,
+      "binary_attack_recall": 0.9997944803288314,
+      "benign_fpr": 0.0016169065177442067,
+      "binary_precision": 0.9921046498077147,
+      "validation_rows": 403328,
+      "known_attack_alerts": 68648,
+      "suspicious_alerts": 0,
+      "extra_attack_detections": 0,
+      "extra_benign_false_alarms": 0,
+      "fpr_guardrail_met": true
+    },
+    {
+      "policy": "OR_IF_1pct",
+      "TP": 68106,
+      "FN": 14,
+      "FP": 3892,
+      "TN": 331316,
+      "binary_attack_recall": 0.9997944803288314,
+      "benign_fpr": 0.011610701415240687,
+      "binary_precision": 0.9459429428595238,
+      "validation_rows": 403328,
+      "known_attack_alerts": 68648,
+      "suspicious_alerts": 3350,
+      "extra_attack_detections": 0,
+      "extra_benign_false_alarms": 3350,
+      "fpr_guardrail_met": false
+    },
+    {
+      "policy": "Frozen_hybrid_policy",
+      "TP": 68106,
+      "FN": 14,
+      "FP": 663,
+      "TN": 334545,
+      "binary_attack_recall": 0.9997944803288314,
+      "benign_fpr": 0.0019778764229970644,
+      "binary_precision": 0.9903590280504297,
+      "validation_rows": 403328,
+      "known_attack_alerts": 68648,
+      "suspicious_alerts": 121,
+      "extra_attack_detections": 0,
+      "extra_benign_false_alarms": 121,
+      "fpr_guardrail_met": true
+    }
+  ],
+  "frozen_policy": {
+    "type": "GATED_OR",
+    "if_fpr_budget": 0.01,
+    "if_score_threshold": 0.6203634619303849,
+    "benign_probability_gate": 0.99
+  },
+  "operational_policy": {
+    "type": "XGBoost_only",
+    "if_fpr_budget": null,
+    "if_score_threshold": null,
+    "benign_probability_gate": null
+  },
+  "test_evaluated": false
+}

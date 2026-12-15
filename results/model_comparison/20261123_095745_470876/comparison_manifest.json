@@ -1,0 +1,45 @@
+{
+  "project": "SentinelAI",
+  "experiment": "08_unified_model_comparison",
+  "source": "saved validation reports (no retraining, no test inference)",
+  "dataset_sha256": "a13ee137ae4eefcf2fdbc7376be63cddd7f0a97f901886dcf8bf22e410a141d9",
+  "rf_split_source": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\random_forest_group_split\\20261122_081932_228794\\split_indices.npz",
+  "train_cap_per_class": 30000,
+  "validation_rows": 403328,
+  "class_names": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "Heartbleed",
+    "Infiltration",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack - Brute Force",
+    "Web Attack - Sql Injection",
+    "Web Attack - XSS"
+  ],
+  "feature_count": 78,
+  "fpr_guardrail": 0.03,
+  "selected_supervised_candidate": "XGBoost",
+  "selection_status": "FPR_GUARDRAIL_MET",
+  "sources": {
+    "Random Forest": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\random_forest_group_split\\20261122_081932_228794",
+    "XGBoost": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\xgboost_group_split\\20261122_102246_389477",
+    "CNN v3": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\cnn_final_optimization_v3\\20261122_195006_288986",
+    "LSTM v1": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\lstm_improvement_v2\\20261123_062427_507548",
+    "CNN-LSTM": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\cnn_lstm_group_split\\20261123_082149_300830"
+  },
+  "limitations": [
+    "Validation reused for multiple experiments: selection bias possible",
+    "Prior experiments have viewed the original test partition",
+    "Only identical-feature grouping; related sessions may leak across partitions",
+    "Very low rare-class support for Heartbleed and SQL Injection",
+    "No unseen attack or independent external dataset tested",
+    "CNN/LSTM/CNN-LSTM use ordered tabular attributes, not time-series flows"
+  ]
+}

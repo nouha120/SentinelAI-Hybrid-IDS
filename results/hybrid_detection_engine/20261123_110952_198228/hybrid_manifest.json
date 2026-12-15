@@ -1,0 +1,41 @@
+{
+  "project": "SentinelAI",
+  "experiment": "11_hybrid_detection_engine",
+  "status": "exploratory_validation_policy_selection",
+  "selected_policy": "GATED_if1.0%_pbenign_le_0.99",
+  "selected_policy_config": {
+    "type": "GATED_OR",
+    "if_fpr_budget": 0.01,
+    "if_score_threshold": 0.6203634619303849,
+    "benign_probability_gate": 0.99
+  },
+  "guardrail_benign_fpr": 0.005,
+  "source_loao_run": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\unseen_attack_evaluation\\20261123_105623_374454",
+  "source_if_v2_run": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\isolation_forest_improvement_v2\\20261123_104931_171348",
+  "rf_split_run": "C:\\Users\\djobi\\OneDrive\\Documents\\project\\SentinelAI\\results\\random_forest_group_split\\20261122_081932_228794",
+  "dataset_sha256": "a13ee137ae4eefcf2fdbc7376be63cddd7f0a97f901886dcf8bf22e410a141d9",
+  "validation_rows": 403328,
+  "test_rows_evaluated": false,
+  "heldout_categories": [
+    "PortScan",
+    "DoS Hulk",
+    "Web Attack - XSS"
+  ],
+  "source_full_class_xgboost_required_for_dashboard": true,
+  "operational_labels": [
+    "BENIGN",
+    "KNOWN_ATTACK",
+    "SUSPICIOUS"
+  ],
+  "limitations": [
+    "Policy selection uses reused labeled Validation and is exploratory.",
+    "Isolation Forest v2 model selection previously used labels of the held-out categories.",
+    "Original test data were previously inspected in earlier experiments.",
+    "Grouping exact-identical features does not guarantee independent hosts or sessions.",
+    "LOAO models are only for evaluation; never deploy as full-class detectors.",
+    "New attacks cannot be named by a supervised model that has not seen their class.",
+    "A suspicious anomaly is not confirmation of malicious behavior."
+  ],
+  "python_version": "3.14.8",
+  "xgboost_version": "3.4.1"
+}

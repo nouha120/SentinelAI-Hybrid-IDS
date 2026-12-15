@@ -1,0 +1,18 @@
+{
+  "model": "SentinelAI CNN-LSTM feature-axis \u2014 validation only",
+  "selection_status": "FPR_GUARDRAIL_MET",
+  "chosen_candidate": "cnn_lstm_unweighted",
+  "train_rows": 141878,
+  "validation_rows": 403328,
+  "test_rows_reserved_not_evaluated": 504160,
+  "validation_macro_f1": 0.6304961371157216,
+  "validation_accuracy": 0.9923015510948905,
+  "validation_attack_recall": 0.996462125660599,
+  "validation_benign_fpr": 0.007771294241187561,
+  "validation_false_alarms": 2605,
+  "binary_TN": 332603,
+  "binary_FP": 2605,
+  "binary_FN": 241,
+  "binary_TP": 67879,
+  "test_evaluated": false
+}

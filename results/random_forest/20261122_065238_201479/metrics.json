@@ -1,0 +1,19 @@
+{
+  "model": "Random Forest Professional V2",
+  "accuracy": 0.9953229133608378,
+  "macro_precision": 0.7856713244277108,
+  "macro_recall": 0.8477698981511582,
+  "macro_f1": 0.7713055794421381,
+  "weighted_f1": 0.9959529982999238,
+  "binary_attack_precision": 0.9760202852323967,
+  "binary_attack_recall": 0.9990487151782779,
+  "benign_false_positive_rate": 0.00498792397353775,
+  "train_macro_f1": 1.0,
+  "validation_macro_f1": 0.7685946798426958,
+  "train_rows": 61880,
+  "validation_rows": 403328,
+  "test_rows": 504160,
+  "training_seconds": 12.501581800024724,
+  "test_prediction_seconds": 7.534260999993421,
+  "binary_average_precision": 0.9963481469415626
+}

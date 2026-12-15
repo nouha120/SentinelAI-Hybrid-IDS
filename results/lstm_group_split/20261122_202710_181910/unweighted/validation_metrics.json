@@ -1,0 +1,17 @@
+{
+  "candidate": "unweighted",
+  "weight_cap": null,
+  "source": "lstm_new",
+  "validation_macro_f1": 0.5876749826565242,
+  "validation_accuracy": 0.9784889717549984,
+  "validation_attack_recall": 0.9940986494421609,
+  "validation_benign_fpr": 0.023967208419846783,
+  "validation_false_alarms": 8034,
+  "binary_TN": 327174,
+  "binary_FP": 8034,
+  "binary_FN": 402,
+  "binary_TP": 67718,
+  "best_epoch_by_loss": 28,
+  "epochs_trained": 30,
+  "training_seconds": 2916.3033673000173
+}

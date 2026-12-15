@@ -1,0 +1,18 @@
+{
+  "dataset": "CSE-CIC-IDS2018 DoS1",
+  "external_rows": 794812,
+  "internal_2017_validation_macro_f1": 0.8324004658480363,
+  "internal_2017_validation_accuracy": 0.9977586480482387,
+  "external_exact_class_accuracy": 0.9534493691589961,
+  "external_binary_attack_recall": 0.3369255953540944,
+  "external_binary_attack_precision": 0.9041891114481461,
+  "external_binary_attack_f1": 0.49092070703485485,
+  "external_benign_fpr": 0.002464028148024608,
+  "TP": 17289,
+  "TN": 741666,
+  "FP": 1832,
+  "FN": 34025,
+  "external_missing_or_nonfinite_values_before_impute": 0,
+  "model_77_features": true,
+  "external_test_not_used_for_training_or_selection": true
+}

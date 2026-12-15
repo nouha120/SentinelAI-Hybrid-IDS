@@ -1,0 +1,2 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,binary_attack_precision,binary_attack_recall,benign_false_positive_rate,train_macro_f1,validation_macro_f1,train_rows,validation_rows,test_rows,training_seconds,test_prediction_seconds,binary_average_precision
+Random Forest Professional V2,0.9953229133608378,0.7856713244277108,0.8477698981511582,0.7713055794421381,0.9959529982999238,0.9760202852323967,0.9990487151782779,0.00498792397353775,1.0,0.7685946798426958,61880,403328,504160,12.501581800024724,7.534260999993421,0.9963481469415626

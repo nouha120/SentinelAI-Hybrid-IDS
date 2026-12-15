@@ -1,4 +1,4 @@
-﻿# SentinelAI: A Hybrid Machine Learning and Deep Learning Framework for Network Intrusion Detection and Cross-Dataset Evaluation 
+# SentinelAI: A Hybrid Machine Learning and Deep Learning Framework for Network Intrusion Detection and Cross-Dataset Evaluation 
 
 **Experimental AI-Based Network Intrusion Detection**
 
@@ -7,6 +7,13 @@ SentinelAI is an independent research project exploring machine learning, deep l
 The project includes model experiments, data-quality analysis, external evaluation, and a Streamlit dashboard for offline analysis of network-flow records.
 
 > **Project status:** Research prototype under active development. Predictions are model outputs, not confirmed security incidents. Current external evaluation shows substantial limitations in attack detection.
+
+## Project guide
+
+- [Research notebooks and saved outputs](notebooks/) cover preprocessing, training, model comparison, and external evaluation.
+- [Experiment results](results/) include metrics, plots, and saved models.
+- [Dashboard source](sentinelai_dashboard/dashboard/) and [trained models](sentinelai_dashboard/models/) support offline inference.
+- [Mixed sample of 5,000 flows](data/processed/dashboard_mixed_test_5000.csv) lets you try the 78-feature profile.
 
 ## Research Objectives
 
@@ -152,11 +159,12 @@ Binary detection success does not necessarily mean the attack subtype was correc
 
 ## Installation
 
-Clone the repository and open it:
+Install Git LFS before cloning to retrieve the datasets and large models.
 
 ```bash
-git clone https://github.com/nouha120/SentinelAI.git
-cd SentinelAI
+git lfs install
+git clone https://github.com/nouha120/SentinelAI-Hybrid-IDS.git
+cd SentinelAI-Hybrid-IDS
 ```
 
 Create a virtual environment:
@@ -181,7 +189,7 @@ Install the packages used by the dashboard:
 
 ```bash
 python -m pip install --upgrade pip
-python -m pip install streamlit pandas numpy scikit-learn xgboost joblib plotly pyarrow
+python -m pip install -r sentinelai_dashboard/requirements.txt pyarrow
 ```
 
 For loading saved models, use the package versions from the training environment. Installing current versions alone does not guarantee artifact compatibility.
@@ -194,7 +202,7 @@ The dashboard requires trained model artifacts. The README does not provide or d
 
 ### Original 78-Feature Bundle
 
-Place the following files in `sentinelai_dashboard/models/`:
+The repository includes the following files in `sentinelai_dashboard/models/`:
 
 ```text
 bundle_manifest.json

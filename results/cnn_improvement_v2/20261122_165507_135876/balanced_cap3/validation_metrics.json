@@ -1,0 +1,11 @@
+{
+  "candidate": "balanced_cap3",
+  "weight_cap": 3.0,
+  "validation_macro_f1": 0.6848141343836064,
+  "validation_attack_recall": 0.9969465648854962,
+  "validation_benign_fpr": 0.028349562062957925,
+  "validation_false_alarms": 9503,
+  "best_epoch_by_loss": 17,
+  "epochs_trained": 22,
+  "training_seconds": 283.3929861000215
+}
